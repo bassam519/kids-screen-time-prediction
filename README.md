@@ -59,7 +59,6 @@ This project includes several visualizations:
 - ❤️ Health impacts vs. excessive screen usage.
 - 🔗 Correlation heatmap for feature analysis.
 
-*(Add screenshots of your plots inside an `/images` folder for better presentation.)*
 
 ---
 
